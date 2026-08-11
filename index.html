@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="it">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EtrusQuest</title>
+</head>
+
+<body>
+
+    <div id="schermata-iniziale">
+
+        <h1>ETRUSQUEST</h1>
+
+        <h2>100 metri per entrare nella leggenda.</h2>
+
+        <p>
+            Sette sigilli ti separano dalla fine della Via.
+        </p>
+
+        <p>
+            Osserva i poster. Risolvi gli enigmi. Sopravvivi.
+        </p>
+
+        <input type="text" placeholder="Nome dell'avventuriero">
+
+        <button id="inizia">INIZIA LA QUEST</button>
+
+<button id="apri-classifica">TABELLONE DEGLI EROI</button>
+
+    </div>
+
+
+    <div id="schermata-gioco" style="display: none;">
+
+        <h1>ETRUSQUEST</h1>
+
+        <h2 id="nome-giocatore"></h2>
+
+        <h3>Sigillo <span id="numero-sigillo">1</span> di 7</h3>
+
+<p id="vite">❤️ ❤️ ❤️</p>
+
+<p>⏱ Tempo: <span id="timer">00:00</span></p>
+
+        <p>
+            Trova il primo poster lungo la Via e inserisci qui la soluzione.
+        </p>
+
+<input id="risposta" type="text" placeholder="Inserisci la soluzione">
+
+<button id="rispondi">SPEZZA IL SIGILLO</button>
+
+<p id="messaggio"></p>
+
+    </div>
+
+<div id="schermata-finale" style="display: none;">
+
+    <h1>⚔ ETRUSQUEST ⚔</h1>
+
+    <h2 id="titolo-finale">SEI SOPRAVVISSUTO</h2>
+
+    <p id="nome-finale"></p>
+
+    <p>
+        Tempo finale:
+        <strong id="tempo-finale"></strong>
+    </p>
+
+    <p>
+        Vite rimaste:
+        <strong id="vite-finali"></strong>
+    </p>
+
+    <h3>
+        Il tuo nome entrerà nel Tabellone degli Eroi.
+    </h3>
+
+</div>
+
+<div id="schermata-classifica" style="display: none;">
+
+    <h1>🏆 TABELLONE DEGLI EROI 🏆</h1>
+
+    <p id="classifica-contenuto">
+        Nessun eroe registrato.
+    </p>
+
+    <button id="torna-home">
+        TORNA ALL'INIZIO
+    </button>
+
+</div>
+    <script src="app.js"></script>
+
+</body>
+
+</html>
